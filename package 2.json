@@ -1,0 +1,1 @@
+{"name":"doxa-audition","private":true,"dependencies":{"@supabase/supabase-js":"2.49.1","country-state-city":"3.2.1","nigeria-state-lga-data":"1.1.5"}}
